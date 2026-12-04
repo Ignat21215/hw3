@@ -3,6 +3,14 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://github.com/Ignat21215/hw3",
+  "bugs": {
+    "url": "https://github.com/Ignat21215/hw3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ignat21215/hw3"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
