@@ -60,3 +60,14 @@ export const products = [
     image: "/images/earbuds.jpg",
   },
 ];
+
+export type productsType = {
+  id:number;
+  name:string;
+  category:string;
+  price:number;
+  discount:number;
+  inStock:boolean;
+  isNew:boolean;
+  image:string;
+}

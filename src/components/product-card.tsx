@@ -1,4 +1,10 @@
-export const ProductCard = ({ product }) => {
+import type {productsType } from "../data/data";
+
+type ProductCardProps = {
+  product: productsType;
+};
+
+export const ProductCard = ({ product }: ProductCardProps) => {
   const newPrice = product.price - (product.price / 100) * product.discount;
   return (
     <li className="card">
